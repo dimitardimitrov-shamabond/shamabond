@@ -1,0 +1,6 @@
+{
+  "name": "SHAMABOND",
+  "description": "2.5D екшън-приключенска мобилна уеб игра в комиксов мегаполис — градски мисии, 20-етапна къща, стрийтуеър герои и Battle Royale арена.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
